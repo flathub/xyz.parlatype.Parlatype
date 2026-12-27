@@ -22,23 +22,6 @@
     ],
     "modules": [
         {
-            "name" : "pocketsphinx",
-            "buildsystem" : "cmake-ninja",
-            "config-opts" : [
-                "-DBUILD_SHARED_LIBS=yes"
-            ],
-            "sources" : [
-                {
-                    "type" : "archive",
-                    "url" : "https://github.com/cmusphinx/pocketsphinx/archive/refs/tags/v5.0.4.tar.gz",
-                    "sha256" : "9acd63cfdc76bbc85b7b6c6610b7a9cf30c79d5b36a31de7dc2f969e962653d7"
-                }
-            ],
-            "cleanup" : [
-                "/bin/pocketsphinx_*"
-            ]
-        },
-        {
             "name": "python3-pycurl",
             "buildsystem": "simple",
             "build-commands": [
@@ -86,8 +69,7 @@
             "config-opts": [
                 "-Dgir=true",
                 "-Dplugin_whisper=true",
-                "-Dplugin_whisper_downloader=true",
-                "-Dplugin_pocketsphinx=true"
+                "-Dplugin_whisper_downloader=true"
             ],
             "sources": [
                 {
@@ -99,15 +81,6 @@
                     "type" : "patch",
                     "path" : "patches/0001-build-add-option-group-for-girepository-early.patch"
                 },
-                {
-                    "type" : "file",
-                    "path" : "data/asr/en.sphinx.pocketsphinx5.asr",
-                    "dest" : "src/plugins/pocketsphinx/asr"
-                }
-            ],
-            "cleanup" : [
-                "/share/parlatype/asr/de.sphinx.bartsch.voxforge.asr",
-                "/share/parlatype/asr/en.sphinx.cmusphinx5.2.asr"
             ]
         }
     ]
