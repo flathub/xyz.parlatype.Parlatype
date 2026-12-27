@@ -74,8 +74,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/gkarsay/parlatype/releases/download/v4.90/parlatype-4.90.tar.gz",
-                    "sha256": "a72abea4ca4def710a589bdd15c2851ef7228c728fea2d3d0f2bf83de8a055ac"
+                    "url": "https://github.com/gkarsay/parlatype/releases/download/v4.91/parlatype-4.91.tar.gz",
+                    "sha256": "562a0118517d23c0b942723dd4cd1c5d9ef16310d156583d55840496000ca8fa"
                 }
             ]
         }
